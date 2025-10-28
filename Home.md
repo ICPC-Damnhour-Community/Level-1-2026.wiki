@@ -22,7 +22,7 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 
 |Week | Topic |
 |-----|--------|
-|[Week 1]()|Introduction to object-oriented-programming|
+|[Week 1](./[Week-1-(Intro-to-OOP)](https://github.com/ICPC-Damnhour-Community/Level-1-2026/wiki/Week-1-(Intro-to-OOP)))|Introduction to object-oriented-programming|
 |[Week 2]()|Arrays and STL1: Vector, Pair with implementation.|
 |[Week 3]()|STL2: Queue, Stack and Deque.|
 |[Week 4]()|STL3: Priority_queue, Set and Map.|
