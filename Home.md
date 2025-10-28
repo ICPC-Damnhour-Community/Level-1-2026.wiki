@@ -27,7 +27,7 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 |[Week 3](./Week-11-(Stack,-Queue-&-Deque))|STL2: Queue, Stack and Deque.|
 |[Week 4](./Week-12-(Set,-Map,-and-Priority-Queue))|STL3: Priority_queue, Set and Map.|
 |[Week 5](./Week-5-(Preprocessing-Techniques))|Prefix Sums, Partial Sum, and Frequency Arrays.|
-|[Week 6](./Wee-k2-(Two-Pointers-&-Sliding-Window))|Sliding Window and Two-Pointer Techniques.|
+|[Week 6](./Week-2-(Two-Pointers-&-Sliding-Window))|Sliding Window and Two-Pointer Techniques.|
 |[Week 7](./Week-3-(Binary-Search))|Standard Binary Search, and Binary Search on Answer.|
 |[Week 8](./Week-5-(Complete-Search-1))|Brute-force and Backtracking.|
 |[Week 9](./Week-6-(Complete-Search-2))|Bitwise Operations and Bitmasking Problems.|
