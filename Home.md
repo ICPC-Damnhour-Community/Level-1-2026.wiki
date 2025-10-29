@@ -25,7 +25,7 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 |[Week 1](./Week-1-(Intro-to-OOP))|Introduction to object-oriented-programming|
 |[Week 2](./Week-2-(Arrays,-Vectors-&-Pairs))|Arrays and STL1: Vector, Pair with implementation.|
 |[Week 3](./Week-3-(Stack,-Queue-&-Deque))|STL2: Queue, Stack and Deque.|
-|[Week 4](./Week-12-(Set,-Map,-and-Priority-Queue))|STL3: Priority_queue, Set and Map.|
+|[Week 4](./Week-4-(Set,-Map,-and-Priority-Queue))|STL3: Priority_queue, Set and Map.|
 |[Week 5](./Week-5-(Preprocessing-Techniques))|Prefix Sums, Partial Sum, and Frequency Arrays.|
 |[Week 6](./Week-2-(Two-Pointers-&-Sliding-Window))|Sliding Window and Two-Pointer Techniques.|
 |[Week 7](./Week-3-(Binary-Search))|Standard Binary Search, and Binary Search on Answer.|
