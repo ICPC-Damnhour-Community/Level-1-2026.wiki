@@ -4,7 +4,7 @@ Welcome to the Level 1 - 2025 Training! This platform will guide you through the
 ## 🌟 Important Platforms
 * **Vjudge Groups:**
 
-    [Join Sheets Group](https://vjudge.net/group/icpcdamanhour?r=ryZKiwHKRnYAyoHAJ1Yq)
+    [Join Sheets Group](https://vjudge.net/group/icpcdamanhour20251?r=xJgtH2Y5Z5k2p23soPkW)
 
 * **YouTube Channel:**
 
