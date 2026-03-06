@@ -1,5 +1,5 @@
 # Introduction to OOP
-Welcome to Week 9! 🎉 This week, we will focus on Object-Oriented Programming (OOP). Understanding OOP is essential for designing efficient and scalable programs, especially in C/C++. This knowledge will provide a solid foundation for implementing data structures and using them efficiently in problem-solving. By the end of this week, you should be able to use these concepts and solve problems efficiently. Let’s get started! 🚀
+Welcome to Week 1! 🎉 This week, we will focus on Object-Oriented Programming (OOP). Understanding OOP is essential for designing efficient and scalable programs, especially in C/C++. This knowledge will provide a solid foundation for implementing data structures and using them efficiently in problem-solving. By the end of this week, you should be able to use these concepts and solve problems efficiently. Let’s get started! 🚀
 ## 📚 Resources
 |📝 Topic|🔗 Link|
 |--|--|
@@ -9,7 +9,7 @@ Welcome to Week 9! 🎉 This week, we will focus on Object-Oriented Programming 
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording||
+|🎬 Recording|[▶ Watch Here](https://youtu.be/2V3-ghe7nKQ?si=OS1AweugbEs-PP21)|
 |📄 Slides| |
 |🔍 problems||
 |💻 Codes and Solutions||
