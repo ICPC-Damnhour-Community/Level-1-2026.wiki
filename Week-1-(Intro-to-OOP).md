@@ -10,9 +10,7 @@ Welcome to Week 1! 🎉 This week, we will focus on Object-Oriented Programming 
 |📝 Topic|🔗 Link|
 |------|-----|
 |🎬 Recording|[▶ Watch Here](https://youtu.be/2V3-ghe7nKQ?si=OS1AweugbEs-PP21)|
-|📄 Slides| |
-|🔍 problems||
-|💻 Codes and Solutions||
+|📄 Content|[Pdf](https://drive.google.com/file/d/1mZ7aRPe8cK926gwklqne8khadGzufY3j/view?usp=sharing)|
 
 ***
 ## 📄 Mentoring Session
