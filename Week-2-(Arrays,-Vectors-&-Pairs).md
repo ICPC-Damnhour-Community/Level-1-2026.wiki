@@ -34,3 +34,13 @@ Welcome to Week 10! 🎉 This week, you'll explore how arrays can be encapsulate
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| **Problem A** | [Video](https://www.youtube.com/watch?v=EzWzRlvzKqU&t=34s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Upsolving/A.cpp)
+| **Problem B** | [Video](https://www.youtube.com/watch?v=EzWzRlvzKqU&t=503s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Upsolving/B.cpp)
+| **Problem C** | [Video](https://www.youtube.com/watch?v=EzWzRlvzKqU&t=1189s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Upsolving/C.cpp)
+| **Problem D** | [Video](https://www.youtube.com/watch?v=EzWzRlvzKqU&t=1731s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Upsolving/D.cpp)
+| **Problem E** | [Video](https://www.youtube.com/watch?v=EzWzRlvzKqU&t=2910s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Upsolving/E.cpp)
+| **Problem F** | [Video](https://www.youtube.com/watch?v=Zm94pSbAPH8&t=16s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Upsolving/F.cpp)
+| **Problem G** | [Video](https://www.youtube.com/watch?v=Zm94pSbAPH8&t=440s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Upsolving/G.cpp)
+| **Problem H** | [Video](https://www.youtube.com/watch?v=Zm94pSbAPH8&t=660s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Upsolving/H.cpp)
+| **Problem I** | [Video](https://www.youtube.com/watch?v=Zm94pSbAPH8&t=983s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Upsolving/I.cpp)
+| **Problem J** | [Video](https://www.youtube.com/watch?v=Zm94pSbAPH8&t=1290s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Upsolving/J.cpp)
