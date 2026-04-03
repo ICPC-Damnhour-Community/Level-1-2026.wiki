@@ -21,6 +21,8 @@ Videos, sessions, and documentation related to Stack, Queue, and Deque 👇
 | Stack | 📖 Documentation | [Explore Here](https://cplusplus.com/reference/stack/stack/) |
 | Queue | 📖 Documentation | [Explore Here](https://cplusplus.com/reference/queue/queue/) |
 | Deque | 📖 Documentation | [Explore Here](https://cplusplus.com/reference/deque/deque/) |
+| Monotinic Stack | 📖 Documentation | [Explore Here](https://www.geeksforgeeks.org/dsa/introduction-to-monotonic-stack-2/) |
+| Monotinic Queue | 📖 Documentation | [Explore Here](https://www.geeksforgeeks.org/dsa/introduction-to-monotonic-queues/) |
 ***
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
