@@ -10,6 +10,7 @@ Videos, sessions, and documentation related to Stack, Queue, and Deque 👇
 
 | 📝 Topic | Type | 🔗 Link |
 |-----------|------|----------|
+| Stack & Queue & Deque (2025 Session) | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=14b39oVwob8) (00:12:30 - 01:11:07) |
 | Stack & Queue (2024 Session) | 🎬 Video | [▶ Watch Here](https://youtu.be/TtBi7k--rR0?si=QPRi_CvH3Eb2fSjd&t=4039) (01:07:19 - 01:35:16) |
 | Deque (2024 Session) | 🎬 Video | [▶ Watch Here](https://youtu.be/aANctpuqSSY?si=vkrYZ_T7l0x-97sh&t=112) (00:01:52 - 44:15) |
 | Stack and Queue Implementation (2024 Session) | 🎬 Video | [▶ Watch Here](https://youtu.be/0AfDGr5yOFc?si=iRxZ84sdNPyu5Q5m&t=7523) |
