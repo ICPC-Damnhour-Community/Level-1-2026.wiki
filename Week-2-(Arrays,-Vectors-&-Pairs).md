@@ -20,7 +20,7 @@ Welcome to Week 10! 🎉 This week, you'll explore how arrays can be encapsulate
 |📝 Topic|🔗 Link|
 |------|-----|
 |🎬 Recording|[▶ Watch Here](https://youtu.be/JtmxjBeydCo?si=bWW0X54Ab_4zqTiF)|
-|📄 Content|[Link](https://ninth-draw-d99.notion.site/Week-2-293b7cd7a76980a79a7bef6a10a102ff) |
+|📄 Content|[Explore Here](https://ninth-draw-d99.notion.site/Week-2-293b7cd7a76980a79a7bef6a10a102ff) |
 |🔍 problems||
 |💻 Codes and Solutions||
 
