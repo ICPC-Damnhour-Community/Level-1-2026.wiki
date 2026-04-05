@@ -14,9 +14,14 @@ Welcome to Week 1! 🎉 This week, we will focus on Object-Oriented Programming 
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
-
+|🔍 Problem Name|💻 Code Solution|
+|------|-----|
+| **A -** [Football (aka Soccer)](https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1135) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Mentoring/Football%20(aka%20Soccer).cpp) |
+| **B -** [Restaurant Customers](https://cses.fi/problemset/task/1619) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Mentoring/Restaurant%20Customers.cpp) |
+| **C -** [Sieve of Erato67henes](https://codeforces.com/contest/2195/problem/A) | [Code_1](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Mentoring/Sieve%20of%20Erato67henes.cpp) |
+| **C -** [Sieve of Erato67henes](https://codeforces.com/contest/2195/problem/A) | [Code_2](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Mentoring/Sieve%20of%20Erato67henes_2.cpp) |
+| **D -** [Recursion]| [Recursion_1](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Mentoring/Recursion_1.pdf) |
+| **D -** [Recursion]| [Recursion_2](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Mentoring/Recursion_2.pdf) |
 ***
 
 
