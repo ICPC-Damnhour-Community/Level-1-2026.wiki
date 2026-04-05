@@ -20,14 +20,16 @@ Welcome to Week 10! 🎉 This week, you'll explore how arrays can be encapsulate
 |📝 Topic|🔗 Link|
 |------|-----|
 |🎬 Recording|[▶ Watch Here](https://youtu.be/JtmxjBeydCo?si=bWW0X54Ab_4zqTiF)|
-|📄 Slides|[Content](https://ninth-draw-d99.notion.site/Week-2-293b7cd7a76980a79a7bef6a10a102ff) |
+|📄 Content|[Link](https://ninth-draw-d99.notion.site/Week-2-293b7cd7a76980a79a7bef6a10a102ff) |
 |🔍 problems||
 |💻 Codes and Solutions||
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
+|🔍 Problem Name|💻 Code Solution|
+|------|-----|
+| **A -** [Loyalty](https://codeforces.com/contest/2161/problem/C) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Mentoring/Loyalty.cpp) |
+| **B -** [Heapify 1](https://codeforces.com/contest/2195/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-2/Mentoring/Heapify%201.cpp) |
 
 ***
 
