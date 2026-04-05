@@ -37,3 +37,21 @@ Welcome to Week 1! 🎉 This week, we will focus on Object-Oriented Programming 
 | **Problem G** | [Video](https://www.youtube.com/watch?v=SR8DIFGN_Lc&t=628s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Upsolving/G.cpp)
 | **Problem H** | [Video](https://www.youtube.com/watch?v=SR8DIFGN_Lc&t=880s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Upsolving/H.cpp)
 | **Problem I** | [Video](https://www.youtube.com/watch?v=SR8DIFGN_Lc&t=1385s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Upsolving/I.cpp)
+***
+
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/f0825qVtEH/contest/677096)
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|------|-----|----|
+| **A - Gold Rush** | [Video](https://www.youtube.com/watch?v=gE0RsjP83oE&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Contest-Upsolving/Gold%20Rush.cpp)
+| **B - Deletion Sort** | [Video](https://www.youtube.com/watch?v=gE0RsjP83oE&t=707s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Contest-Upsolving/Deletion%20Sort.cpp)
+| **C - Bashar and the bad land** | [Video](https://www.youtube.com/watch?v=gE0RsjP83oE&t=1045s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Contest-Upsolving/Bashar%20and%20the%20bad%20land.cpp)
+| **D - Feeding the Kids** | [Video](https://www.youtube.com/watch?v=gE0RsjP83oE&t=2063s) |
+| **E - Balanced Round** | [Video](https://www.youtube.com/watch?v=gE0RsjP83oE&t=2108s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Contest-Upsolving/Balanced%20Round.cpp)
+| **F - Circle of Apple Trees** | [Video](https://www.youtube.com/watch?v=gE0RsjP83oE&t=2648s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-1/Contest-Upsolving/Circle%20of%20Apple%20Trees.cpp)
+
+
+
