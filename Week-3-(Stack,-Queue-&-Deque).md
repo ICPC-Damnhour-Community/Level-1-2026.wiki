@@ -47,3 +47,12 @@ Videos, sessions, and documentation related to Stack, Queue, and Deque 👇
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| **Problem A** | [Video](https://www.youtube.com/watch?v=GdnL82YRuuc&t=39s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Upsolving/A.cpp)
+| **Problem B** | [Video](https://www.youtube.com/watch?v=GdnL82YRuuc&t=484s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Upsolving/B.cpp)
+| **Problem C** | [Video](https://www.youtube.com/watch?v=GdnL82YRuuc&t=783s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Upsolving/C.cpp)
+| **Problem D** | [Video](https://www.youtube.com/watch?v=GdnL82YRuuc&t=1327s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Upsolving/D.cpp)
+| **Problem E** | [Video](https://www.youtube.com/watch?v=GdnL82YRuuc&t=1956s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Upsolving/E.cpp)
+| **Problem F** | [Video](https://www.youtube.com/watch?v=GdnL82YRuuc&t=3502s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Upsolving/F.cpp)
+| **Problem G** | [Video](https://www.youtube.com/watch?v=GdnL82YRuuc&t=4677s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Upsolving/G.cpp)
+| **Problem H** | [Video](https://www.youtube.com/watch?v=GdnL82YRuuc&t=5627s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Upsolving/H.cpp)
+| **Problem I** | [Video](https://www.youtube.com/watch?v=GdnL82YRuuc&t=6193s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Upsolving/I.cpp)
