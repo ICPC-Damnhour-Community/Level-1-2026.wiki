@@ -34,8 +34,13 @@ Videos, sessions, and documentation related to Stack, Queue, and Deque 👇
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
+|🔍 Problem Name|💻 Code Solution|
+|----|-----|
+| **A -** [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Mentoring/Monotonic%20Stack/maximum-rectangle-area.cpp) |
+| **B -** [Remove K Digits](https://leetcode.com/problems/remove-k-digits/description/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Mentoring/Monotonic%20Stack/remove-K-digits.cpp) |
+| **C -** [Find the Different Ones!](https://codeforces.com/contest/1927/problem/D) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Mentoring/Monotonic%20Stack/Find-the-Different-Ones.cpp) |
+| **D -** [Imbalanced Array](https://codeforces.com/contest/817/problem/D) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Mentoring/Monotonic%20Stack/Imbalanced-Array.cpp) |
+| **E -** [Mike and Feet](https://codeforces.com/contest/547/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-3/Mentoring/Monotonic%20Stack/Mike-and-Feet.cpp) |
 
 ***
 
