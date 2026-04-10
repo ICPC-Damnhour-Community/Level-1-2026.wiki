@@ -27,10 +27,10 @@ Videos, sessions, and documentation related to Stack, Queue, and Deque 👇
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording||
-|📄 Slides| |
-|🔍 problems||
-|💻 Codes and Solutions||
+|🎬 Recording|[Monotonic Stack](https://www.youtube.com/watch?si=_UtGFgavmiGk7rig&v=xyzso83xsHk&feature=youtu.be)|
+|📄 Content|[Explore Here](https://ninth-draw-d99.notion.site/Week-3-322b7cd7a769801989a2e8d46510b7dc)|
+|📄 More Resources|[Explore Here](https://codinginterviewhq.com/coding-patterns/monotonic-stack/)|
+|💻 Codes and Solutions|[Explore Here](https://github.com/ICPC-Damnhour-Community/Level-1-2026/tree/main/Week-3/Session)|
 
 ***
 ## 📄 Mentoring Session
