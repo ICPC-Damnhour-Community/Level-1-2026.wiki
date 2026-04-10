@@ -10,6 +10,7 @@ C++ STL advanced containers and comparator topics 👇
 
 | 📝 Topic | Type | 🔗 Link |
 |-----------|------|----------|
+| Priority Queue & Set & Map (2025 Session) | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=YQQEvp2_B0Y) |
 | Priority Queue & Set (2024 Session) | 🎬 Video | [▶ Watch Here](https://youtu.be/aANctpuqSSY?si=9IDmED4_iHHNEmYY&t=2656) |
 | Map (2024 Session) | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=ZdOJrdpgXcM) |
 | Set | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=u9MlGkEwf_4) |
