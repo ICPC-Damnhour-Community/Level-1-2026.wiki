@@ -41,9 +41,13 @@ C++ STL advanced containers and comparator topics 👇
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
-
+|🔍 Problem Name|💻 Code Solution|
+|----|-----|
+|🎬 Recording| [▶ Watch Here](https://www.youtube.com/watch?v=UQ2etOOm6B8) |
+| **A -** [Ohana Cleans Up](https://codeforces.com/contest/554/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Mentoring/Ohana%20Cleans%20Up.cpp) |
+| **B -** [Concert Tickets](https://cses.fi/problemset/task/1091/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Mentoring/Concert%20Tickets.cpp) |
+| **C -** [Replace with Occurrences](https://codeforces.com/contest/2137/problem/D) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Mentoring/Replace%20with%20Occurrences.cpp) |
+| **D -** [Autocomplete](https://codeforces.com/group/2QN7VVtg4T/contest/618800/problem/J) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Mentoring/Autocomplete.cpp) |
 ***
 
 ## 📄 Practice Sheet
