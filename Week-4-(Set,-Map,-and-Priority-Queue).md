@@ -34,8 +34,8 @@ C++ STL advanced containers and comparator topics 👇
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording||
-|📄 Slides| |
+|🎬 Recording| [▶ Watch Here](https://www.youtube.com/watch?v=vidD80k3d6I) |
+|📄 Content|[Explore Here](https://ninth-draw-d99.notion.site/Week-4-33ab7cd7a76980aba300f64db95893ca) |
 |🔍 problems||
 |💻 Codes and Solutions||
 
