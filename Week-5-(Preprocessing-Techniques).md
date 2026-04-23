@@ -18,7 +18,7 @@ Welcome to Week 1! 🎉 In this week, we’ll explore fundamental problem-solvin
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording||
+|🎬 Recording|[▶ Watch Here](https://www.youtube.com/watch?v=I_1iuY7hdV8)|
 |📄 Slides| |
 |🔍 problems||
 |💻 Codes and Solutions||
