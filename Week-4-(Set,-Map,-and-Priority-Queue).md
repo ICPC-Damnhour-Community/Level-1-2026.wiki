@@ -53,3 +53,12 @@ C++ STL advanced containers and comparator topics 👇
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| **Problem A** | [Video](https://www.youtube.com/watch?v=7gU5E6DkSO0&t=23s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Upsolving/A.cpp)
+| **Problem B** | [Video](https://www.youtube.com/watch?v=7gU5E6DkSO0&t=409s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Upsolving/B.cpp)
+| **Problem C** | [Video](https://www.youtube.com/watch?v=7gU5E6DkSO0&t=838s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Upsolving/C.cpp)
+| **Problem D** | [Video](https://www.youtube.com/watch?v=7gU5E6DkSO0&t=1435s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Upsolving/D.cpp)
+| **Problem E** | [Video](https://www.youtube.com/watch?v=7gU5E6DkSO0&t=2404s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Upsolving/E.cpp)
+| **Problem F** | [Video](https://www.youtube.com/watch?v=7gU5E6DkSO0&t=3871s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Upsolving/F.cpp)
+| **Problem G** | [Video](https://www.youtube.com/watch?v=elmPDO5Fvwk&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Upsolving/G.cpp)
+| **Problem H** | [Video](https://www.youtube.com/watch?v=elmPDO5Fvwk&t=2157s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Upsolving/H.cpp)
+| **Problem I** | [Video](https://www.youtube.com/watch?v=elmPDO5Fvwk&t=3394s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-4/Upsolving/I.cpp)
