@@ -31,8 +31,8 @@ Welcome to Week 1! 🎉 In this week, we’ll explore fundamental problem-solvin
 |🎬 Recording| [▶ Part2](https://drive.google.com/file/d/1EygCwE3_iNpI0AM6if0hTXgO-kVHZSWq/view?usp=drive_link) |
 | **A -** [Restaurant Customers](https://cses.fi/problemset/task/1619) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Mentoring/Restaurant%20Customers.cpp) |
 | **B -** [Nested Sum (Easy Version)](https://codeforces.com/gym/104168/problem/C3) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Mentoring/Nested%20Sum%20(Easy%20Version).cpp) |
-| **C -** [Land Lot](https://codeforces.com/contest/2137/problem/D) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Mentoring/Land%20Lot.cpp) |
-| **D -** [Recursive Queries](https://codeforces.com/group/2QN7VVtg4T/contest/618800/problem/J) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Mentoring/Recursive%20Queries.cpp) |
+| **C -** [Land Lot](https://codeforces.com/contest/48/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Mentoring/Land%20Lot.cpp) |
+| **D -** [Recursive Queries](https://codeforces.com/contest/932/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Mentoring/Recursive%20Queries.cpp) |
 ***
 
 ***
