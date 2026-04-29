@@ -25,11 +25,29 @@ Welcome to Week 1! 🎉 In this week, we’ll explore fundamental problem-solvin
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
+|🔍 Problem Name|💻 Code Solution|
+|----|-----|
+|🎬 Recording| [▶ Part1](https://sider.ai/video-share/XkUdmdtUuv2887-xCMnp8c) |
+|🎬 Recording| [▶ Part2](https://drive.google.com/file/d/1EygCwE3_iNpI0AM6if0hTXgO-kVHZSWq/view?usp=drive_link) |
+| **A -** [Restaurant Customers](https://cses.fi/problemset/task/1619) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Mentoring/Restaurant%20Customers.cpp) |
+| **B -** [Nested Sum (Easy Version)](https://codeforces.com/gym/104168/problem/C3) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Mentoring/Nested%20Sum%20(Easy%20Version).cpp) |
+| **C -** [Land Lot](https://codeforces.com/contest/2137/problem/D) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Mentoring/Land%20Lot.cpp) |
+| **D -** [Recursive Queries](https://codeforces.com/group/2QN7VVtg4T/contest/618800/problem/J) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Mentoring/Recursive%20Queries.cpp) |
+***
 
 ***
 
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| **Problem A** | [Video](https://www.youtube.com/watch?v=JQci9AzAuMo&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/A.cpp)
+| **Problem B** | [Video](https://www.youtube.com/watch?v=JQci9AzAuMo&t=1112s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/B.cpp)
+| **Problem C** | [Video](https://www.youtube.com/watch?v=JQci9AzAuMo&t=2978s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/C.cpp)
+| **Problem D** | [Video](https://www.youtube.com/watch?v=JQci9AzAuMo&t=4021s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/D.cpp)
+| **Problem E** | [Video](https://www.youtube.com/watch?v=JQci9AzAuMo&t=5023s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/E.cpp)
+| **Problem F** | [Video](https://www.youtube.com/watch?v=JQci9AzAuMo&t=6310s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/F.cpp)
+| **Problem G** | [Video](https://www.youtube.com/watch?v=mQIYgW4uoSE&t=19s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/G.cpp)
+| **Problem H** | [Video](https://www.youtube.com/watch?v=mQIYgW4uoSE&t=265s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/H.cpp)
+| **Problem I** | [Video](https://www.youtube.com/watch?v=mQIYgW4uoSE&t=603s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/I.cpp)
+| **Problem J** | [Video](https://www.youtube.com/watch?v=mQIYgW4uoSE&t=1200s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/J.cpp)
+| **Problem K** | [Video](https://www.youtube.com/watch?v=mQIYgW4uoSE&t=1334s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-5/Upsolving/K.cpp)
