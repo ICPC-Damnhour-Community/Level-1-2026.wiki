@@ -15,6 +15,7 @@ Fundamental searching techniques and optimization strategies 👇
 | Binary Search (USACO Guide) | 📄 Article | [Explore Here](https://usaco.guide/silver/binary-search?lang=cpp) |
 | Interactive Problems (CF Blog) | 📄 Article | [Read Here](https://codeforces.com/blog/entry/45307) |
 | Interactive Problems (CS Academy) | 📄 Article | [Read Here](https://csacademy.com/lesson/interactive-problems) |
+| Binary Search (2025 Session) | 🎬 Video | [▶ Watch Here](https://youtu.be/2Vgq16RTmAE?si=0KX2dSwS48Uz_rKn) |
 | Binary Search (2024 Session - Part 1) | 🎬 Video | [▶ Watch Here](https://youtu.be/w4x6DOPD2Lk) |
 | Ternary Search & Interactive Problems (Part 2) | 🎬 Video | [▶ Watch Here](https://youtu.be/bPt0Ih9rqE4) |
 ## 🎥 Lecture Session
