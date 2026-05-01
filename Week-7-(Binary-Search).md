@@ -10,14 +10,14 @@ Fundamental searching techniques and optimization strategies 👇
 
 | 📝 Topic | Type | 🔗 Link |
 |-----------|------|----------|
-| Binary Search (Dr. Mostafa Saad) | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=GU7DpgHINWQ) |
-| Binary Search for Optimization (Eng. Muhammed Afifi) | 🎬 Video | [▶ Watch Here](https://youtu.be/SxBEcw7sZ5A) |
+| Binary Search (Dr. Mostafa Saad) | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=2G7RzlxTNPo) |
+| Binary Search for Optimization (Eng. Muhammed Afifi) | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=MTF8a-NYA4I) |
 | Binary Search (USACO Guide) | 📄 Article | [Explore Here](https://usaco.guide/silver/binary-search?lang=cpp) |
 | Interactive Problems (CF Blog) | 📄 Article | [Read Here](https://codeforces.com/blog/entry/45307) |
-| Interactive Problems (CS Academy) | 📄 Article | [Read Here](https://csacademy.com/lesson/interactive-problems) |
+| Interactive Problems (CS Academy) | 📄 Article | [Read Here](https://csacademy.com/blog/introducing-interactive-problems/) |
 | Binary Search (2025 Session) | 🎬 Video | [▶ Watch Here](https://youtu.be/2Vgq16RTmAE?si=0KX2dSwS48Uz_rKn) |
-| Binary Search (2024 Session - Part 1) | 🎬 Video | [▶ Watch Here](https://youtu.be/w4x6DOPD2Lk) |
-| Ternary Search & Interactive Problems (Part 2) | 🎬 Video | [▶ Watch Here](https://youtu.be/bPt0Ih9rqE4) |
+| Binary Search (2024 Session - Part 1) | 🎬 Video | [▶ Watch Here](https://youtu.be/b7LHIiDvqZQ) |
+| Ternary Search & Interactive Problems (Part 2) | 🎬 Video | [▶ Watch Here](https://youtu.be/bUm-_CYA_gI) |
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
