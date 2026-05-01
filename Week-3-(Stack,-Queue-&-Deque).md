@@ -1,5 +1,5 @@
 # Stack, Queue, and Deque
-Welcome to Week 11! 🎉 This week, you'll dive into fundamental linear data structures: Stack, Queue, and Deque. These structures are essential building blocks in computer science and are widely used in various applications, from algorithm design to system development. Understanding how they work and their underlying principles is crucial for efficient problem-solving and optimizing memory usage. Let’s get started! 🚀
+Welcome to Week 3! 🎉 This week, you'll dive into fundamental linear data structures: Stack, Queue, and Deque. These structures are essential building blocks in computer science and are widely used in various applications, from algorithm design to system development. Understanding how they work and their underlying principles is crucial for efficient problem-solving and optimizing memory usage. Let’s get started! 🚀
 
 
 ***
