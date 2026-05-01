@@ -1,5 +1,5 @@
 # Set, Map, and Priority Queue
-Welcome to Week 12! 🎉 This week, we will explore three essential data structures: Set, Map, and Priority Queue. These structures play a crucial role in solving a wide range of computational problems efficiently. Understanding their implementation and use cases will enhance your problem-solving skills. Let’s dive in! 🚀
+Welcome to Week 4! 🎉 This week, we will explore three essential data structures: Set, Map, and Priority Queue. These structures play a crucial role in solving a wide range of computational problems efficiently. Understanding their implementation and use cases will enhance your problem-solving skills. Let’s dive in! 🚀
 
 
 ***
