@@ -1,5 +1,5 @@
 # Frequency Array, Prefix Sum, and Partial Sum
-Welcome to Week 1! 🎉 In this week, we’ll explore fundamental problem-solving techniques: Frequency Arrays, Prefix Sums, and Partial Sums. These tools are essential for optimizing computations and solving problems efficiently. Mastering them will help you tackle a wide variety of competitive programming challenges. Let’s get started! 🚀
+Welcome to Week 5! 🎉 In this week, we’ll explore fundamental problem-solving techniques: Frequency Arrays, Prefix Sums, and Partial Sums. These tools are essential for optimizing computations and solving problems efficiently. Mastering them will help you tackle a wide variety of competitive programming challenges. Let’s get started! 🚀
 
 ***
 ## 📚 Resources
