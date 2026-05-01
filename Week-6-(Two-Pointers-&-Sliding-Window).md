@@ -1,5 +1,5 @@
 # Two Pointers & Sliding Window
-Welcome to Week 2! 🎉 This week, we’ll dive deep into two fundamental techniques for optimizing problems involving arrays and strings: Two Pointers and Sliding Window. These techniques are especially powerful for reducing time complexity from (O(n^2)) to (O(n)) in many problems. Mastering them will open the door to solving a whole new range of challenges efficiently! 🚀
+Welcome to Week 6! 🎉 This week, we’ll dive deep into two fundamental techniques for optimizing problems involving arrays and strings: Two Pointers and Sliding Window. These techniques are especially powerful for reducing time complexity from (O(n^2)) to (O(n)) in many problems. Mastering them will open the door to solving a whole new range of challenges efficiently! 🚀
 
 
 ***
