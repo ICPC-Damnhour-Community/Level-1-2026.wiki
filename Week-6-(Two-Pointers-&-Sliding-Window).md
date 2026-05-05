@@ -22,8 +22,12 @@ Welcome to Week 6! 🎉 This week, we’ll dive deep into two fundamental techni
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
+|🔍 Problem Name|💻 Code Solution|
+|----|-----|
+|🎬 Recording| [▶ Watch here](https://youtu.be/8BRqr72ikKM) |
+| **A -** [Distinct Values Subarrays II](https://cses.fi/problemset/task/2428) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-6/Mentoring/Distinct%20Values%20Subarrays%20II.cpp) |
+| **B -** [Split](https://codeforces.com/contest/2148/problem/E) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-6/Mentoring/Split.cpp) |
+| **C -** [Quiz Master](https://codeforces.com/contest/1777/problem/C) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-6/Mentoring/Quiz%20Master.cpp) |
 
 ***
 
