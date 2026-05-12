@@ -36,3 +36,20 @@ Fundamental searching techniques and optimization strategies 👇
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| **Problem A**| [Video](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=67s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/A.cpp) |
+| **Problem B**| [Video](https://youtu.be/SOX3peFKdfg?si=h8L6OEDotXgbRzYP) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/B.cpp) |
+| **Problem C**| [Video](https://youtu.be/EYgrqSO4HIo?si=HLe1GiwFOero3Jp6) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/C.cpp) |
+| **Problem D**| [Video](https://www.youtube.com/watch?v=vYA6Unet6RU&t=15s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/D.cpp) |
+| **Problem E**| [Video](https://www.youtube.com/watch?v=vYA6Unet6RU&t=2840s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/E.cpp) |
+| **Problem F**| [Video](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=3554s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/F.cpp) |
+| **Problem G**| [Video](https://www.youtube.com/watch?v=vYA6Unet6RU&t=734s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/G.cpp) |
+| **Problem H**| [Video](https://youtu.be/PpuAHaghejA?si=K3yhb45wpy-yem8t) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/H.cpp) |
+| **Problem I** | [Video](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=976s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/I.cpp) |
+| **Problem J**| [Video](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=2388s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/J.cpp) |
+| **Problem K**| [Video](https://www.youtube.com/watch?v=tg0Rl7r2uy0&t=4221s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/K.cpp) |
+| **Problem L**| [Video](https://www.youtube.com/watch?v=vYA6Unet6RU&t=1860s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/L.cpp) |
+| **Problem M**| [Video](https://www.youtube.com/watch?v=vYA6Unet6RU&t=3736s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/M.cpp) |
+| **Problem N** | [Video](https://youtu.be/ucJ92_-YJZU?si=8lZCNRhPfX_BCBfT) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/N.cpp) |
+| **Problem O**| [Video](https://youtu.be/JdQN96TmEto?si=IWqGSA8IUykkGH7O) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/O.cpp) |
+| **Problem P**| [Video](https://youtu.be/-30AlE-2I8g?si=04i7n6Y2GKZ9lEiu) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/P.cpp) |
+| **Problem Q**| [Video](https://youtu.be/8EOZnFBX6Q8?si=mc3CGz13bEHK9fkM) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Upsolving/Q.cpp) |
