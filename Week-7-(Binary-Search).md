@@ -28,9 +28,15 @@ Fundamental searching techniques and optimization strategies 👇
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
-
+|🔍 Problem Name|💻 Code Solution|
+|----|-----|
+| **A -** [Mafia](https://codeforces.com/contest/348/problem/A) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Mentoring/Mafia.cpp) |
+| **B -** [Ropes](https://codeforces.com/edu/course/2/lesson/6/2/practice/contest/283932/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Mentoring/Ropes(Doubles).cpp) |
+| **C -** [Building an Aquarium](https://codeforces.com/problemset/problem/1873/E) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Mentoring/Building%20an%20Aquarium.cpp) |
+| **D -** [Energy exchange](https://codeforces.com/problemset/problem/68/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Mentoring/Energy%20exchange(Doubles).cpp) |
+| **E -** [Magic Powder - 2](https://codeforces.com/problemset/problem/670/D2) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Mentoring/Magic%20Powder%20-%202.cpp) |
+| **F -** [Kth Excluded](https://atcoder.jp/contests/abc205/tasks/abc205_d) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Mentoring/Kth%20Excluded.cpp) |
+| **G -** [Splitting an Array](https://codeforces.com/edu/course/2/lesson/6/3/practice/contest/285083/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-1-2026/blob/main/Week-7/Mentoring/Splitting%20an%20Array.cpp) |
 ***
 
 ## 📄 Practice Sheet
