@@ -3,8 +3,7 @@ Welcome to Week 7! This week, we’ll explore Binary Search and its powerful var
 
 
 ***
-##📚 Resources
-## 🔍 Binary Search & Ternary Search
+## 📚 Resources
 
 Fundamental searching techniques and optimization strategies 👇
 
