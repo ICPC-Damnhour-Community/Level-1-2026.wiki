@@ -25,18 +25,12 @@ Powerful tricks for optimization and representing sets efficiently 👇
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording||
-|📄 Slides| |
-|🔍 problems||
-|💻 Codes and Solutions||
+|🎬 Recording|[▶ Watch Here](https://youtu.be/_1zHMcBbOaU)|
+|📄 Content|[Read Here](https://ninth-draw-d99.notion.site/Bitmask-3d7b7cd7a76980c1aa6ae8466215fa74)|
 
 ***
-## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
-
-***
-
-## 📄 Practice Sheet
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|------|-----|----|
+## 📄 Practice Session
+|🎬 Recording|🔗 Link|
+|------|-----|
+|Practice P1|[▶ Watch Here](https://youtu.be/faQ0Xfa3SsA)|
+|Practice P2|[▶ Watch Here](https://youtu.be/IU9qqEnvc9Y)|
