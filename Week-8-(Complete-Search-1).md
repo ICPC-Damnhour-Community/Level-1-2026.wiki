@@ -19,7 +19,7 @@ Exploring all possibilities — the foundation for many problem-solving approach
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording||
+|🎬 Recording|[▶ Watch Here](https://youtu.be/QM5CAQgMy5Q)|
 |📄 Slides| |
 |🔍 problems||
 |💻 Codes and Solutions||
